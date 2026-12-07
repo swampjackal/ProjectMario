@@ -1,5 +1,5 @@
 # Project Mario
-*Catchy slogan here*
+
 ## What is it?
 Project Mario is a versatile general purpose Minecraft server plugin.
 The plugin is *free and open source.*
